@@ -508,72 +508,99 @@
   },
   {
     "id": "ev-vbt-20270108-k",
-    "title": "K Volleyball: Scrimmage tourney at Mt. Side Middle School",
+    "title": "K VB: Scrimmage",
     "type": "game",
     "status": "booked",
     "start": "2027-01-08",
     "end": "2027-01-08",
     "who": "K",
-    "notes": ""
+    "notes": "Scrimmage tourney at Mt. Side Middle School"
   },
   {
     "id": "ev-vbt-20270122-k",
-    "title": "K Volleyball: SLC",
+    "title": "K VB: SLC",
     "type": "game",
     "status": "booked",
     "start": "2027-01-22",
     "end": "2027-01-23",
     "who": "K",
-    "notes": ""
+    "notes": "Volleyball tournament, SLC"
   },
   {
     "id": "ev-vbt-20270213-k",
-    "title": "K Volleyball: Spike n Ignite",
+    "title": "K VB: Spike n Ignite",
     "type": "game",
     "status": "booked",
     "start": "2027-02-13",
     "end": "2027-02-13",
     "who": "K",
-    "notes": "We are hosting"
+    "notes": "Spike n Ignite volleyball tournament. We are hosting"
   },
   {
     "id": "ev-vbt-20270220-k",
-    "title": "K Volleyball: Believe Tournament",
+    "title": "K VB: Believe",
     "type": "game",
     "status": "booked",
     "start": "2027-02-20",
     "end": "2027-02-20",
     "who": "K",
-    "notes": "We are hosting"
+    "notes": "Believe Tournament (volleyball). We are hosting"
   },
   {
     "id": "ev-vbt-20270313-k",
-    "title": "K Volleyball: Rising Champions, Portland",
+    "title": "K VB: Rising Champs",
     "type": "game",
     "status": "booked",
     "start": "2027-03-13",
     "end": "2027-03-13",
     "who": "K",
-    "notes": ""
+    "notes": "Rising Champions volleyball tournament, Portland"
   },
   {
     "id": "ev-vbt-20270320-k",
-    "title": "K Volleyball: Spring Bid, Spokane",
+    "title": "K VB: Spring Bid",
     "type": "game",
     "status": "booked",
     "start": "2027-03-20",
     "end": "2027-03-20",
     "who": "K",
-    "notes": ""
+    "notes": "Spring Bid volleyball tournament, Spokane"
   },
   {
     "id": "ev-vbt-20270423-k",
-    "title": "K Volleyball: Boise",
+    "title": "K VB: Boise",
     "type": "game",
     "status": "booked",
     "start": "2027-04-23",
     "end": "2027-04-24",
     "who": "K",
-    "notes": ""
+    "notes": "Volleyball tournament, Boise"
+  },
+  {
+    "id": "ev-break-20270308-john",
+    "title": "John Spring Break",
+    "type": "holiday",
+    "status": "booked",
+    "start": "2027-03-08",
+    "end": "2027-03-12",
+    "notes": "Gonzaga spring break"
+  },
+  {
+    "id": "ev-break-20270329-candy",
+    "title": "Candy Spring Break",
+    "type": "holiday",
+    "status": "booked",
+    "start": "2027-03-29",
+    "end": "2027-04-02",
+    "notes": "Whitworth spring break"
+  },
+  {
+    "id": "ev-break-20270412-sps",
+    "title": "SPS Spring Break",
+    "type": "holiday",
+    "status": "booked",
+    "start": "2027-04-12",
+    "end": "2027-04-16",
+    "notes": "Spokane Public Schools spring break"
   }
 ]
